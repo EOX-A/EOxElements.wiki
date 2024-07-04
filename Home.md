@@ -1,1 +1,2 @@
-Welcome to the EOxElements wiki!
+## EOxElements Workshop
+In order to get started with using EOxElements, we recommend following our hands-on [EOxElements Workshop](https://github.com/EOX-A/EOxElements-FOSS4G-Workshop). It introduces various elements and describes how to use them step by step.
